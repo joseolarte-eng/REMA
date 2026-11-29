@@ -42,11 +42,8 @@
           Averigua donde se encuentra el camión de basura en tiempo real para evitar preocupaciones.
         </p>
 
-        <button id="btn-locate" class="btn-primary" type="button">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
+        <!-- RE3 - Tarea 1: Botón visible de alto contraste -->
+        <button id="btn-locate" class="btn-visible-action" type="button">
           Ver unidad en el mapa
         </button>
 
