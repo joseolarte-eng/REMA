@@ -42,9 +42,9 @@
           Averigua donde se encuentra el camión de basura en tiempo real para evitar preocupaciones.
         </p>
 
-        <!-- RE3 - Tarea 1: Botón visible de alto contraste -->
+        <!-- RE3 - Tarea 2: Texto exacto del botón -->
         <button id="btn-locate" class="btn-visible-action" type="button">
-          Ver unidad en el mapa
+          Ver camión en tiempo real
         </button>
 
       </div>
@@ -65,7 +65,7 @@
           <span class="status-indicator"></span>
           <div>
             <h3 id="status-title">Unidad #402 — En ruta activa</h3>
-            <p id="status-desc">Haz clic en "Ver unidad en el mapa" o selecciona una ruta para actualizar su posición.</p>
+            <p id="status-desc">Presiona "Ver camión en tiempo real" para actualizar su posición en el mapa.</p>
           </div>
         </div>
 
