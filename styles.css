@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.visualizacion-app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.telefono-contenedor {
+  position: relative;
+  width: 240px;
+}
+
+.telefono-imagen {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.icono-rema {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 115px;
+  height: auto;
+  display: block;
+}
