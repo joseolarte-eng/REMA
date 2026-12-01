@@ -80,7 +80,7 @@
     </section>
 
     <!-- =========================================================
-         3. SECCIÓN DE CONTENEDORES (HISTORIA 2 - TAREA 3)
+         3. SECCIÓN DE CONTENEDORES (HISTORIA 2 - TAREA 4)
          ========================================================= -->
     <section id="contenedores" class="containers-section" aria-labelledby="containers-heading">
       <div class="containers-wrapper">
@@ -92,7 +92,7 @@
 
         <div class="containers-list">
           
-          <!-- TAREA 3: Tarjeta mostrando el estado "Lleno" -->
+          <!-- TAREA 4: Indicador visual de color rojo asociado al estado "Lleno" -->
           <article class="container-card" data-status="lleno">
             <img 
               src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=500&q=80" 
@@ -107,6 +107,7 @@
               </div>
 
               <div class="container-card-status">
+                <span class="status-dot status-dot--full" role="img" aria-label="Indicador de estado lleno"></span>
                 <span class="status-label">Lleno</span>
               </div>
 

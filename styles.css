@@ -5,6 +5,7 @@
   --color-text-secondary: #e2e8f0;
   --color-text-muted: #94a3b8;
   --color-accent: #10b981;
+  --color-status-full: #ef4444;
   --font-heading: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
 }
@@ -224,7 +225,7 @@ body {
 }
 
 /* =========================================
-   3. SECCIÓN DE CONTENEDORES (TAREAS 1, 2 Y 3)
+   3. SECCIÓN DE CONTENEDORES (TAREAS 1 A 4)
    ========================================= */
 .containers-section {
   padding: clamp(3.5rem, 7vw, 4.5rem) 1.5rem 5rem 1.5rem;
@@ -316,6 +317,18 @@ body {
   display: flex;
   align-items: center;
   gap: 0.65rem;
+}
+
+.status-dot {
+  width: clamp(18px, 3.5vw, 22px);
+  height: clamp(18px, 3.5vw, 22px);
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.status-dot--full {
+  background-color: var(--color-status-full);
 }
 
 .status-label {
