@@ -26,14 +26,21 @@
   </header>
 
   <main>
-    <!-- TAREA 1: Sección con imagen de fondo relacionada con ubicación o mapas -->
-    <section id="mapeo" class="hero-location" aria-label="Vista previa de ubicación en mapa">
+    <!-- TAREA 1 y TAREA 2: Imagen de fondo y título "MAPEO EN TIEMPO REAL" -->
+    <section id="mapeo" class="hero-location" aria-labelledby="hero-heading">
       <img 
         src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80" 
-        alt="Persona visualizando un mapa de ubicación en su teléfono móvil" 
+        alt="Persona visualizando un mapa de ubicación en tiempo real en su teléfono móvil" 
         class="hero-bg-image"
       />
       <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 id="hero-heading" class="hero-title">
+          <span class="hero-title-line">MAPEO</span>
+          <span class="hero-title-line">EN TIEMPO REAL</span>
+        </h1>
+      </div>
     </section>
   </main>
 

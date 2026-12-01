@@ -79,7 +79,7 @@ body {
 }
 
 /* =========================================
-   SECCIÓN DE IMAGEN DE FONDO (TAREA 1)
+   SECCIÓN DE IMAGEN Y TÍTULO (TAREAS 1 Y 2)
    ========================================= */
 .hero-location {
   position: relative;
@@ -88,6 +88,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
+  padding: 5rem 1.5rem 2rem 1.5rem;
   overflow: hidden;
 }
 
@@ -106,4 +108,24 @@ body {
   inset: 0;
   background: rgba(15, 23, 42, 0.35);
   z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 780px;
+  z-index: 3;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.1rem, 5.5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 1px;
+  color: var(--color-text-primary);
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.45);
+}
+
+.hero-title-line {
+  display: block;
 }
