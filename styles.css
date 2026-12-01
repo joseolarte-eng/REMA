@@ -82,7 +82,7 @@ body {
 }
 
 /* =========================================
-   0. SECCIÓN INICIO / BOTÓN (TAREAS 1 A 3)
+   0. SECCIÓN INICIO / BOTÓN CONTRASTADO (TAREA 4)
    ========================================= */
 .truck-cta-section {
   position: relative;
@@ -109,7 +109,7 @@ body {
 .truck-cta-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(10, 35, 18, 0.45);
+  background: rgba(8, 28, 15, 0.52);
   z-index: 2;
 }
 
@@ -129,12 +129,26 @@ body {
   font-family: var(--font-heading);
   font-size: clamp(1.05rem, 2.6vw, 1.45rem);
   font-weight: 800;
-  color: #0f172a;
+  color: #090d16;
   background-color: #e5e7eb;
-  border: none;
+  border: 2px solid rgba(255, 255, 255, 0.9);
   border-radius: 26px;
   padding: clamp(0.95rem, 2.2vw, 1.25rem) clamp(1.75rem, 4.5vw, 2.75rem);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(15, 23, 42, 0.15);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
   cursor: pointer;
+}
+
+.btn-truck-visible:hover,
+.btn-truck-visible:focus-visible {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.65), 0 0 0 3px var(--color-accent);
+  outline: none;
+}
+
+.btn-truck-visible:active {
+  transform: translateY(0);
 }
 
 /* =========================================
