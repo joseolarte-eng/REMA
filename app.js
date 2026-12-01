@@ -1,3 +1,3 @@
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('REMA - Vista de mapeo inicializada.');
+  console.log('REMA - Vista de mapeo y mapa inicializados.');
 });

@@ -26,7 +26,9 @@
   </header>
 
   <main>
-    <!-- TAREA 4: Título y texto superpuestos sobre la imagen de fondo -->
+    <!-- =========================================================
+         1. SECCIÓN DE CONTENIDO (Aparece PRIMERO, antes del mapa)
+         ========================================================= -->
     <section id="mapeo" class="hero-location" aria-labelledby="hero-heading">
       <img 
         src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80" 
@@ -44,6 +46,36 @@
         <p class="hero-subtitle">
           Averigua donde se encuentra el camión de basura en tiempo real para evitar preocupaciones.
         </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. SECCIÓN DEL MAPA (Aparece DESPUÉS del contenido - Tarea 5)
+         ========================================================= -->
+    <section id="mapa-section" class="map-section" aria-labelledby="map-heading">
+      <div class="map-container">
+        
+        <div class="map-header">
+          <h2 id="map-heading" class="map-title">Ubicación en Vivo de Unidades</h2>
+          <p class="map-description">Consulta el recorrido actual y el tiempo estimado de llegada a tu zona.</p>
+        </div>
+
+        <div id="status-panel" class="status-card" role="status" aria-live="polite">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <div>
+            <h3 id="status-title">Unidad #402 — En ruta activa</h3>
+            <p id="status-desc">Monitoreo GPS activo en tiempo real en tu zona.</p>
+          </div>
+        </div>
+
+        <div class="map-frame-wrapper">
+          <iframe 
+            title="Mapa de rastreo de unidades en tiempo real"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-68.1500%2C-16.5200%2C-68.1000%2C-16.4800&amp;layer=mapnik&amp;marker=-16.5000%2C-68.1250" 
+            loading="lazy">
+          </iframe>
+        </div>
+
       </div>
     </section>
   </main>
