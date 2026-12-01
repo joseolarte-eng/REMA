@@ -26,7 +26,7 @@
   </header>
 
   <main>
-    <!-- TAREAS 1, 2 y 3: Imagen de fondo, título y descripción -->
+    <!-- TAREA 4: Título y texto superpuestos sobre la imagen de fondo -->
     <section id="mapeo" class="hero-location" aria-labelledby="hero-heading">
       <img 
         src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80" 
