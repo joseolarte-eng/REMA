@@ -27,7 +27,7 @@
 
   <main>
     <!-- =========================================================
-         0. SECCIÓN INICIO / ACCESO DIRECTO AL CAMIÓN (HISTORIA 3 - TAREA 2)
+         0. SECCIÓN INICIO / ACCESO DIRECTO AL CAMIÓN (HISTORIA 3 - TAREA 3)
          ========================================================= -->
     <section id="inicio" class="truck-cta-section" aria-label="Acceso rápido al seguimiento del camión">
       <img 
@@ -38,10 +38,10 @@
       <div class="truck-cta-overlay" aria-hidden="true"></div>
 
       <div class="truck-cta-content">
-        <!-- TAREA 2: Texto exacto "Ver camión en tiempo real" -->
-        <button id="btn-track-truck" type="button" class="btn-truck-visible">
+        <!-- TAREA 3: Redirecciona directamente a la sección Mapeo (#mapeo) -->
+        <a href="#mapeo" id="btn-track-truck" class="btn-truck-visible" role="button">
           Ver camión en tiempo real
-        </button>
+        </a>
       </div>
     </section>
 

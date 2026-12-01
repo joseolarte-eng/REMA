@@ -82,7 +82,7 @@ body {
 }
 
 /* =========================================
-   0. SECCIÓN INICIO / BOTÓN (TAREAS 1 Y 2)
+   0. SECCIÓN INICIO / BOTÓN (TAREAS 1 A 3)
    ========================================= */
 .truck-cta-section {
   position: relative;
@@ -125,6 +125,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-decoration: none;
   font-family: var(--font-heading);
   font-size: clamp(1.05rem, 2.6vw, 1.45rem);
   font-weight: 800;
