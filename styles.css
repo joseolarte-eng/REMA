@@ -82,7 +82,7 @@ body {
 }
 
 /* =========================================
-   0. SECCIÓN INICIO / BOTÓN CONTRASTADO (TAREA 4)
+   0. SECCIÓN INICIO / ÁREA COMPLETA CLICKEABLE (TAREA 5)
    ========================================= */
 .truck-cta-section {
   position: relative;
@@ -103,6 +103,7 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  pointer-events: none;
   z-index: 1;
 }
 
@@ -110,12 +111,13 @@ body {
   position: absolute;
   inset: 0;
   background: rgba(8, 28, 15, 0.52);
+  pointer-events: none;
   z-index: 2;
 }
 
 .truck-cta-content {
   position: relative;
-  z-index: 3;
+  z-index: 5;
   display: flex;
   justify-content: center;
   width: 100%;
@@ -125,6 +127,9 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
+  width: min(100%, 440px);
+  min-height: clamp(60px, 9vh, 78px);
   text-decoration: none;
   font-family: var(--font-heading);
   font-size: clamp(1.05rem, 2.6vw, 1.45rem);
@@ -136,6 +141,8 @@ body {
   padding: clamp(0.95rem, 2.2vw, 1.25rem) clamp(1.75rem, 4.5vw, 2.75rem);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(15, 23, 42, 0.15);
   transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
   cursor: pointer;
 }
 
