@@ -1,17 +1,8 @@
 :root {
   --color-bg-dark: #0f172a;
-  --color-bg-surface: #1e293b;
   --color-text-primary: #ffffff;
   --color-text-secondary: #e2e8f0;
-  --color-text-muted: #94a3b8;
   --color-accent: #10b981;
-  --color-accent-hover: #059669;
-
-  /* Colores asociados a los estados del contenedor */
-  --color-status-available: #16a34a;
-  --color-status-medium: #f59e0b;
-  --color-status-full: #e60000;
-
   --font-heading: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
 }
@@ -34,7 +25,61 @@ body {
 }
 
 /* =========================================
-   1. SECCIÓN DE CONTENIDO (HERO)
+   NAVEGACIÓN PRINCIPAL
+   ========================================= */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.main-nav {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-brand {
+  font-family: var(--font-heading);
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  font-weight: 800;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.nav-links a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--color-accent);
+}
+
+/* =========================================
+   SECCIÓN DE IMAGEN DE FONDO (TAREA 1)
    ========================================= */
 .hero-location {
   position: relative;
@@ -43,8 +88,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
-  padding: 2rem 1.5rem;
   overflow: hidden;
 }
 
@@ -61,316 +104,6 @@ body {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.85));
+  background: rgba(15, 23, 42, 0.35);
   z-index: 2;
-}
-
-.hero-content {
-  position: relative;
-  max-width: 780px;
-  z-index: 3;
-  animation: fadeInUp 0.8s ease-out forwards;
-}
-
-.live-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: rgba(255, 255, 255, 0.12);
-  backdrop-filter: blur(6px);
-  padding: 0.4rem 1rem;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  margin-bottom: 1.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.pulse-dot {
-  width: 10px;
-  height: 10px;
-  background-color: var(--color-accent);
-  border-radius: 50%;
-  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-  animation: pulse 1.8s infinite;
-}
-
-.hero-title {
-  font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 5.5vw, 4.2rem);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: 1px;
-  margin-bottom: 1.25rem;
-  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
-}
-
-.hero-subtitle {
-  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
-  color: var(--color-text-secondary);
-  max-width: 600px;
-  margin: 0 auto 2.25rem auto;
-  font-weight: 400;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-}
-
-/* Estilo de botón visible de alto contraste */
-.btn-visible-action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #e5e7eb;
-  color: #0f172a;
-  font-family: var(--font-heading);
-  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
-  font-weight: 800;
-  padding: clamp(0.95rem, 2.2vw, 1.15rem) clamp(1.75rem, 4vw, 2.5rem);
-  border: 2px solid #ffffff;
-  border-radius: 22px;
-  cursor: pointer;
-  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
-}
-
-.btn-visible-action:hover {
-  background-color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.55);
-}
-
-.btn-visible-action:active {
-  transform: translateY(0);
-}
-
-/* =========================================
-   2. SECCIÓN DEL MAPA
-   ========================================= */
-.map-section {
-  padding: 4.5rem 1.5rem;
-  background-color: var(--color-bg-dark);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.map-container {
-  max-width: 1080px;
-  margin: 0 auto;
-}
-
-.map-header {
-  text-align: center;
-  margin-bottom: 2rem;
-}
-
-.map-title {
-  font-family: var(--font-heading);
-  font-size: clamp(1.6rem, 3.5vw, 2.3rem);
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-}
-
-.map-description {
-  color: var(--color-text-muted);
-  font-size: 1rem;
-}
-
-.status-card {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  background: var(--color-bg-surface);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 12px;
-  padding: 1.15rem 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.status-indicator {
-  width: 12px;
-  height: 12px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background-color: var(--color-accent);
-  animation: pulse 1.8s infinite;
-}
-
-.status-card h3 {
-  font-size: 1rem;
-  color: var(--color-accent);
-  margin-bottom: 0.2rem;
-}
-
-.status-card p {
-  font-size: 0.92rem;
-  color: var(--color-text-secondary);
-}
-
-.map-frame-wrapper {
-  width: 100%;
-  height: clamp(340px, 50vh, 450px);
-  border-radius: 14px;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.5);
-}
-
-.map-frame-wrapper iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-  display: block;
-}
-
-/* =========================================
-   3. SECCIÓN DE CONTENEDORES
-   ========================================= */
-.containers-section {
-  padding: 4rem 1.5rem 5rem 1.5rem;
-  background-color: var(--color-bg-dark);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.containers-wrapper {
-  max-width: 720px;
-  margin: 0 auto;
-}
-
-.containers-header {
-  text-align: center;
-  margin-bottom: 2.25rem;
-}
-
-.containers-title {
-  font-family: var(--font-heading);
-  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-}
-
-.containers-description {
-  color: var(--color-text-muted);
-  font-size: 1rem;
-}
-
-.containers-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-
-.container-card {
-  display: flex;
-  align-items: stretch;
-  gap: clamp(0.85rem, 2.5vw, 1.25rem);
-  background-color: #ffffff;
-  color: #111827;
-  padding: 0.5rem;
-  border-radius: 20px;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35);
-}
-
-.container-card-img {
-  width: clamp(115px, 28%, 155px);
-  min-height: 135px;
-  object-fit: cover;
-  border-radius: 16px;
-  flex-shrink: 0;
-  display: block;
-}
-
-.container-card-info {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 0.45rem 0.65rem 0.45rem 0;
-}
-
-.container-card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 0.75rem;
-}
-
-.container-card-title {
-  font-family: var(--font-heading);
-  font-size: clamp(1.1rem, 2.6vw, 1.45rem);
-  font-weight: 700;
-  line-height: 1.2;
-  color: #0f172a;
-}
-
-.container-card-distance {
-  font-size: clamp(0.85rem, 1.8vw, 0.95rem);
-  font-weight: 400;
-  color: #6b7280;
-  white-space: nowrap;
-  padding-top: 0.15rem;
-}
-
-.container-card-status {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  margin: 0.65rem 0;
-}
-
-.status-dot {
-  width: clamp(20px, 3.5vw, 24px);
-  height: clamp(20px, 3.5vw, 24px);
-  border-radius: 50%;
-  flex-shrink: 0;
-  display: inline-block;
-}
-
-.status-dot--available,
-.container-card[data-status="disponible"] .status-dot {
-  background-color: var(--color-status-available);
-}
-
-.status-dot--medium,
-.container-card[data-status="medio"] .status-dot {
-  background-color: var(--color-status-medium);
-}
-
-.status-dot--full,
-.container-card[data-status="lleno"] .status-dot {
-  background-color: var(--color-status-full);
-}
-
-.status-label {
-  font-size: clamp(0.95rem, 2vw, 1.05rem);
-  font-weight: 600;
-  color: #1f2937;
-}
-
-.container-card-types {
-  display: flex;
-  align-items: flex-end;
-  gap: 0.65rem;
-  font-size: clamp(0.9rem, 1.9vw, 1rem);
-  color: #1f2937;
-}
-
-.type-line {
-  width: 24px;
-  height: 1px;
-  background-color: #9ca3af;
-  margin-bottom: 0.35rem;
-  flex-shrink: 0;
-}
-
-/* =========================================
-   4. ANIMACIONES
-   ========================================= */
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-  70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
-}
-
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
 }
