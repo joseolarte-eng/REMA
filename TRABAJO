@@ -1,4 +1,3 @@
-hola
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -81,7 +80,7 @@ hola
     </section>
 
     <!-- =========================================================
-         3. SECCIÓN DE CONTENEDORES (HISTORIA 2 - TAREA 1)
+         3. SECCIÓN DE CONTENEDORES (HISTORIA 2 - TAREA 2)
          ========================================================= -->
     <section id="contenedores" class="containers-section" aria-labelledby="containers-heading">
       <div class="containers-wrapper">
@@ -93,7 +92,7 @@ hola
 
         <div class="containers-list">
           
-          <!-- TAREA 1: Tarjeta base del contenedor -->
+          <!-- TAREA 2: Tarjeta con distancia de referencia "150 m" -->
           <article class="container-card">
             <img 
               src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=500&q=80" 
@@ -104,6 +103,7 @@ hola
             <div class="container-card-info">
               <div class="container-card-header">
                 <h3 class="container-card-title">Contenedor Av. Ayacucho</h3>
+                <span class="container-card-distance">150 m</span>
               </div>
 
               <div class="container-card-types">
