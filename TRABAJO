@@ -26,7 +26,7 @@
   </header>
 
   <main>
-    <!-- TAREA 1 y TAREA 2: Imagen de fondo y título "MAPEO EN TIEMPO REAL" -->
+    <!-- TAREAS 1, 2 y 3: Imagen de fondo, título y descripción -->
     <section id="mapeo" class="hero-location" aria-labelledby="hero-heading">
       <img 
         src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80" 
@@ -40,6 +40,10 @@
           <span class="hero-title-line">MAPEO</span>
           <span class="hero-title-line">EN TIEMPO REAL</span>
         </h1>
+
+        <p class="hero-subtitle">
+          Averigua donde se encuentra el camión de basura en tiempo real para evitar preocupaciones.
+        </p>
       </div>
     </section>
   </main>
