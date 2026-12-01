@@ -1,4 +1,3 @@
-hola
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -28,7 +27,7 @@ hola
 
   <main>
     <!-- =========================================================
-         0. SECCIÓN INICIO / ACCESO DIRECTO AL CAMIÓN (HISTORIA 3 - TAREA 1)
+         0. SECCIÓN INICIO / ACCESO DIRECTO AL CAMIÓN (HISTORIA 3 - TAREA 2)
          ========================================================= -->
     <section id="inicio" class="truck-cta-section" aria-label="Acceso rápido al seguimiento del camión">
       <img 
@@ -39,9 +38,9 @@ hola
       <div class="truck-cta-overlay" aria-hidden="true"></div>
 
       <div class="truck-cta-content">
-        <!-- TAREA 1: Botón visible en pantalla -->
+        <!-- TAREA 2: Texto exacto "Ver camión en tiempo real" -->
         <button id="btn-track-truck" type="button" class="btn-truck-visible">
-          Acceder
+          Ver camión en tiempo real
         </button>
       </div>
     </section>
