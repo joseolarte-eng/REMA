@@ -58,7 +58,7 @@ body {
 
 .indicadores {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     width: 100%;
 }
@@ -86,6 +86,15 @@ body {
 .icono {
     font-size: 38px;
     margin-bottom: 15px;
+}
+
+/* VALORES NUMÉRICOS DE LOS INDICADORES */
+
+.valor {
+    font-size: 36px;
+    font-weight: 700;
+    color: #38834d;
+    margin-bottom: 10px;
 }
 
 .tarjeta h2 {
