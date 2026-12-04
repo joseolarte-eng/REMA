@@ -6,7 +6,7 @@
 
 body {
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  background-color: #0e1712;
+  background-color: #12944c;
 }
 
 /* Contenedor principal con la imagen de fondo */
@@ -28,7 +28,7 @@ body {
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: rgba(8, 15, 10, 0.62);
+  background: rgba(249, 250, 249, 0.62);
   z-index: 1;
 }
 
@@ -92,4 +92,9 @@ body {
     font-size: 13px;
     color: #333333;
     margin: 3px 0 0 0;
+}
+.destination-distance {
+    font-size: 13px;
+    color: #333333;
+    margin: 0;
 }
