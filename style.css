@@ -82,3 +82,9 @@ body {
     display: block;
     margin-bottom: 3px;
 }
+.destination-name {
+    font-size: 19px;
+    font-weight: bold;
+    color: #111111;
+    margin: 0;
+}
