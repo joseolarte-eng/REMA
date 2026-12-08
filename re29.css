@@ -1,0 +1,68 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SECCIÓN CAMPAÑAS DE CONCIENTIZACIÓN */
+
+.campanas {
+    width: 100%;
+    min-height: 330px;
+    background-color: #bde2cc;
+    padding: 45px 55px;
+    display: flex;
+    align-items: center;
+}
+
+/* CONTENIDO DE LA SECCIÓN */
+
+.campanas-contenido {
+    width: 100%;
+    max-width: 370px;
+}
+
+/* TÍTULO */
+
+.campanas h1 {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.05;
+    color: #080808;
+    margin-bottom: 28px;
+}
+
+.campanas h1 span {
+    display: block;
+    color: #237b42;
+}
+
+/* PÁRRAFO DESCRIPTIVO */
+
+.campanas p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #111111;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+    .campanas {
+        padding: 35px 25px;
+    }
+
+    .campanas h1 {
+        font-size: clamp(24px, 7vw, 32px);
+    }
+
+    .campanas p {
+        font-size: 14px;
+    }
+}
