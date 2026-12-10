@@ -28,18 +28,20 @@
 
   <main>
     <!-- =========================================================
-         SECCIÓN EDUCACIÓN CIUDADANA (HISTORIA 4 - TAREA 7)
+         SECCIÓN EDUCACIÓN CIUDADANA (HISTORIA 4 - TAREA 8 COMPLETA)
          ========================================================= -->
     <section id="educacion" class="education-section" aria-labelledby="education-heading">
       <div class="education-wrapper">
         
         <article class="education-card">
-          <h2 id="education-heading" class="education-title">Educación Ciudadana</h2>
-          
-          <p class="education-subtitle">
-            Aprende, aplica y comparte buenas prácticas para un entorno más limpio.
-          </p>
+          <header class="education-card-header">
+            <h2 id="education-heading" class="education-title">Educación Ciudadana</h2>
+            <p class="education-subtitle">
+              Aprende, aplica y comparte buenas prácticas para un entorno más limpio.
+            </p>
+          </header>
 
+          <!-- Barra de 4 pestañas interactivas fiel al wireframe -->
           <div class="education-tabs" role="tablist" aria-label="Categorías de educación ciudadana">
             <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="consejos">
               Consejos
@@ -55,9 +57,11 @@
             </button>
           </div>
 
+          <!-- Contenido principal en 2 columnas fluidas fiel al wireframe -->
           <div class="education-content" role="tabpanel">
             <div class="education-media">
               <img 
+                id="edu-img"
                 src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80" 
                 alt="Separemos nuestros residuos sólidos correctamente para generar una economía circular" 
                 class="education-img"
@@ -65,14 +69,13 @@
             </div>
 
             <div class="education-info">
-              <h3 class="education-guide-title">¿Cómo separar tus residuos?</h3>
+              <h3 id="edu-guide-title" class="education-guide-title">¿Cómo separar tus residuos?</h3>
 
-              <p class="education-guide-desc">
+              <p id="edu-guide-desc" class="education-guide-desc">
                 Deposita cada tipo de residuo en su contenedor correspondiente:
               </p>
 
-              <!-- TAREA 7: 3 párrafos distintos de clasificación de residuos -->
-              <div class="waste-categories">
+              <div id="edu-waste-list" class="waste-categories">
                 <p class="waste-item">
                   <span class="waste-dot waste-dot--organic" aria-hidden="true"></span>
                   <span><strong>Orgánicos:</strong> restos de comida y poda.</span>
