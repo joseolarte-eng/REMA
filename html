@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REMA | Educación Ciudadana</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación principal REMA -->
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-brand">REMA</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#mapeo">Mapeo</a></li>
+        <li><a href="#contenedores">Contenedores</a></li>
+        <li><a href="#educacion" class="active">Educación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECCIÓN EDUCACIÓN CIUDADANA (HISTORIA 4 - TAREA 8 COMPLETA)
+         ========================================================= -->
+    <section id="educacion" class="education-section" aria-labelledby="education-heading">
+      <div class="education-wrapper">
+        
+        <article class="education-card">
+          <header class="education-card-header">
+            <h2 id="education-heading" class="education-title">Educación Ciudadana</h2>
+            <p class="education-subtitle">
+              Aprende, aplica y comparte buenas prácticas para un entorno más limpio.
+            </p>
+          </header>
+
+          <!-- Barra de 4 pestañas interactivas fiel al wireframe -->
+          <div class="education-tabs" role="tablist" aria-label="Categorías de educación ciudadana">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="consejos">
+              Consejos
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="separacion">
+              Separación de Residuos
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="reciclaje">
+              Reciclaje
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="cuidado">
+              Cuidado Ambiental
+            </button>
+          </div>
+
+          <!-- Contenido principal en 2 columnas fluidas fiel al wireframe -->
+          <div class="education-content" role="tabpanel">
+            <div class="education-media">
+              <img 
+                id="edu-img"
+                src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80" 
+                alt="Separemos nuestros residuos sólidos correctamente para generar una economía circular" 
+                class="education-img"
+              />
+            </div>
+
+            <div class="education-info">
+              <h3 id="edu-guide-title" class="education-guide-title">¿Cómo separar tus residuos?</h3>
+
+              <p id="edu-guide-desc" class="education-guide-desc">
+                Deposita cada tipo de residuo en su contenedor correspondiente:
+              </p>
+
+              <div id="edu-waste-list" class="waste-categories">
+                <p class="waste-item">
+                  <span class="waste-dot waste-dot--organic" aria-hidden="true"></span>
+                  <span><strong>Orgánicos:</strong> restos de comida y poda.</span>
+                </p>
+
+                <p class="waste-item">
+                  <span class="waste-dot waste-dot--recyclable" aria-hidden="true"></span>
+                  <span><strong>Reciclables:</strong> plástico, papel, vidrio y metal.</span>
+                </p>
+
+                <p class="waste-item">
+                  <span class="waste-dot waste-dot--nonrecyclable" aria-hidden="true"></span>
+                  <span><strong>No aprovechables:</strong> pañales, toallas, entre otros.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
