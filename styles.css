@@ -80,7 +80,7 @@ body {
 }
 
 /* =========================================
-   SECCIÓN EDUCACIÓN CIUDADANA (TAREAS 1 A 6)
+   SECCIÓN EDUCACIÓN CIUDADANA (TAREAS 1 A 7)
    ========================================= */
 .education-section {
   min-height: 100vh;
@@ -186,4 +186,44 @@ body {
   color: #334155;
   line-height: 1.5;
   margin-bottom: 0.85rem;
+}
+
+.waste-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.waste-item {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: clamp(0.9rem, 1.8vw, 0.98rem);
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.waste-item strong {
+  color: #090d16;
+  font-weight: 700;
+}
+
+.waste-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.waste-dot--organic {
+  background-color: #38a169;
+}
+
+.waste-dot--recyclable {
+  background-color: #3182ce;
+}
+
+.waste-dot--nonrecyclable {
+  background-color: #8c959f;
 }
