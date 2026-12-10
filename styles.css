@@ -80,7 +80,7 @@ body {
 }
 
 /* =========================================
-   SECCIÓN EDUCACIÓN CIUDADANA (TAREAS 1 A 4)
+   SECCIÓN EDUCACIÓN CIUDADANA (TAREAS 1 A 5)
    ========================================= */
 .education-section {
   min-height: 100vh;
@@ -170,4 +170,13 @@ body {
 
 .education-info {
   flex: 2 1 300px;
+}
+
+.education-guide-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+  font-weight: 800;
+  color: #090d16;
+  line-height: 1.25;
+  margin-bottom: 0.45rem;
 }
