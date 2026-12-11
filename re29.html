@@ -1,6 +1,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -35,79 +36,154 @@
 
         </div>
 
-        <!-- Criterio 4: Tarjetas de campañas -->
-        <div class="campanas-tarjetas">
+        <!-- Contenedor del carrusel -->
+        <div class="campanas-carrusel">
 
-            <article class="tarjeta">
+            <button type="button" class="flecha flecha-anterior"
+                aria-label="Campaña anterior">
+                &#10094;
+            </button>
 
-                <!-- Criterio 5: Ícono de reciclaje -->
-                <svg class="tarjeta-icono" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" aria-hidden="true">
+            <!-- Criterio 4: Tarjetas de campañas -->
+            <div class="campanas-tarjetas">
 
-                    <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-2.77L7 10"/>
-                    <path d="M11 19h8.185a1.83 1.83 0 0 0 1.57-2.77L17 10"/>
-                    <path d="m14 16-3 3 3 3"/>
-                    <path d="M8 6l2.5-4a1.77 1.77 0 0 1 3 0L17 8"/>
-                    <path d="m13.5 7 3.5 1 1-3.5"/>
-                    <path d="M3 11l4-1 1 4"/>
+                <!-- Primera tarjeta -->
+                <article class="tarjeta">
 
-                </svg>
+                    <!-- Criterio 5: Ícono de reciclaje -->
+                    <svg class="tarjeta-icono" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
 
-                <h2>
-                    Separa para
-                    <span>Reciclar</span>
-                </h2>
+                        <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-2.77L7 10"/>
+                        <path d="M11 19h8.185a1.83 1.83 0 0 0 1.57-2.77L17 10"/>
+                        <path d="m14 16-3 3 3 3"/>
+                        <path d="M8 6l2.5-4a1.77 1.77 0 0 1 3 0L17 8"/>
+                        <path d="m13.5 7 3.5 1 1-3.5"/>
+                        <path d="M3 11l4-1 1 4"/>
 
-            </article>
+                    </svg>
 
-            <article class="tarjeta">
+                    <h2>
+                        Separa para
+                        <span>Reciclar</span>
+                    </h2>
 
-                <!-- Criterio 5: Ícono de basurero -->
-                <svg class="tarjeta-icono" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" aria-hidden="true">
+                    <!-- Criterio 6: Botón Conoce más -->
+                    <button type="button" class="boton-tarjeta">
+                        Conoce más
+                    </button>
 
-                    <path d="M3 6h18"/>
-                    <path d="M19 6l-1 14H6L5 6"/>
-                    <path d="M9 6V3h6v3"/>
-                    <path d="M10 10v6"/>
-                    <path d="M14 10v6"/>
+                </article>
 
-                </svg>
+                <!-- Segunda tarjeta -->
+                <article class="tarjeta">
 
-                <h2>
-                    Tu basura tiene un
-                    <span>Lugar</span>
-                </h2>
+                    <!-- Criterio 5: Ícono de basurero -->
+                    <svg class="tarjeta-icono" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
 
-            </article>
+                        <path d="M3 6h18"/>
+                        <path d="M19 6l-1 14H6L5 6"/>
+                        <path d="M9 6V3h6v3"/>
+                        <path d="M10 10v6"/>
+                        <path d="M14 10v6"/>
 
-            <article class="tarjeta">
+                    </svg>
 
-                <!-- Criterio 5: Ícono de árbol -->
-                <svg class="tarjeta-icono" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" aria-hidden="true">
+                    <h2>
+                        Tu basura tiene un
+                        <span>Lugar</span>
+                    </h2>
 
-                    <path d="M12 2L5 10h4l-6 8h18l-6-8h4L12 2z"/>
-                    <path d="M12 18v4"/>
+                    <!-- Criterio 6: Botón Conoce más -->
+                    <button type="button" class="boton-tarjeta">
+                        Conoce más
+                    </button>
 
-                </svg>
+                </article>
 
-                <h2>
-                    Mi Barrio
-                    <span>Limpio</span>
-                </h2>
+                <!-- Tercera tarjeta -->
+                <article class="tarjeta">
 
-            </article>
+                    <!-- Criterio 5: Ícono de árbol -->
+                    <svg class="tarjeta-icono" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+
+                        <path d="M12 2L5 10h4l-6 8h18l-6-8h4L12 2z"/>
+                        <path d="M12 18v4"/>
+
+                    </svg>
+
+                    <h2>
+                        Mi Barrio
+                        <span>Limpio</span>
+                    </h2>
+
+                    <!-- Criterio 6: Botón Conoce más -->
+                    <button type="button" class="boton-tarjeta">
+                        Conoce más
+                    </button>
+
+                </article>
+
+            </div>
+
+            <button type="button" class="flecha flecha-siguiente"
+                aria-label="Siguiente campaña">
+                &#10095;
+            </button>
 
         </div>
 
     </section>
+
+    <!-- Funcionamiento del carrusel -->
+    <script>
+
+        const tarjetas = document.querySelector(".campanas-tarjetas");
+        const anterior = document.querySelector(".flecha-anterior");
+        const siguiente = document.querySelector(".flecha-siguiente");
+
+        function distanciaTarjeta() {
+            const tarjeta = tarjetas.querySelector(".tarjeta");
+            const espacio = parseFloat(getComputedStyle(tarjetas).gap) || 0;
+            return tarjeta.offsetWidth + espacio;
+        }
+
+        anterior.addEventListener("click", () => {
+            tarjetas.scrollBy({
+                left: -distanciaTarjeta(),
+                behavior: "smooth"
+            });
+        });
+
+        siguiente.addEventListener("click", () => {
+            tarjetas.scrollBy({
+                left: distanciaTarjeta(),
+                behavior: "smooth"
+            });
+        });
+
+        function actualizarFlechas() {
+            anterior.disabled = tarjetas.scrollLeft <= 1;
+
+            siguiente.disabled =
+                tarjetas.scrollLeft + tarjetas.clientWidth >=
+                tarjetas.scrollWidth - 1;
+        }
+
+        tarjetas.addEventListener("scroll", actualizarFlechas);
+        window.addEventListener("resize", actualizarFlechas);
+
+        actualizarFlechas();
+
+    </script>
 
 </body>
 </html>
