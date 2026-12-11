@@ -1,0 +1,162 @@
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Sección Nuestras Campañas */
+
+.campanas {
+    width: 100%;
+    padding: 25px 40px;
+}
+
+/* Título principal */
+
+.campanas h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+/* Descripción principal */
+
+.descripcion {
+    font-size: 14px;
+    margin: 0 0 22px;
+}
+
+/* Distribución de las cuatro tarjetas */
+
+.campanas-lista {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* Diseño de cada tarjeta */
+
+.tarjeta {
+    border: 1px solid #d9d9d9;
+    border-radius: 14px;
+    background-color: #ffffff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Contenedor de la imagen */
+
+.imagen {
+    position: relative;
+    width: 100%;
+    height: 100px;
+}
+
+/* Imagen de la campaña */
+
+.imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Indicador no interactivo En curso */
+
+.estado {
+    position: absolute;
+    top: 20px;
+    right: 18px;
+    background-color: #d9f8dc;
+    color: #000000;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Contenido de cada tarjeta */
+
+.contenido {
+    padding: 10px 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Título de cada campaña */
+
+.contenido h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+/* Descripción de cada campaña */
+
+.contenido p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 0 0 10px;
+    flex: 1;
+}
+
+/* Botón Saber más */
+
+.boton {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 13px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el mouse */
+
+.boton:hover {
+    background-color: #333333;
+}
+
+/* Adaptación para tablets */
+
+@media (max-width: 900px) {
+
+    .campanas-lista {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .campanas {
+        padding: 25px;
+    }
+
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 500px) {
+
+    .campanas-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .campanas {
+        padding: 20px;
+    }
+
+    .imagen {
+        height: 150px;
+    }
+
+}
