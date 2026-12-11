@@ -1,0 +1,287 @@
+
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SECCIÓN CAMPAÑAS DE CONCIENTIZACIÓN */
+
+.campanas {
+    width: 100%;
+    min-height: 350px;
+    background-color: #bde2cc;
+    padding: 45px 55px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    overflow: hidden;
+}
+
+/* CONTENIDO DE LA SECCIÓN */
+
+.campanas-contenido {
+    width: 100%;
+    max-width: 370px;
+    flex-shrink: 0;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.campanas h1 {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.05;
+    color: #080808;
+    margin-bottom: 28px;
+}
+
+.campanas h1 span {
+    display: block;
+    color: #237b42;
+}
+
+/* PÁRRAFO DESCRIPTIVO */
+
+.campanas p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #111111;
+}
+
+/* BOTÓN VER TODAS LAS CAMPAÑAS */
+
+.boton-campanas {
+    background-color: #080808;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-campanas:hover {
+    background-color: #237b42;
+}
+
+/* CONTENEDOR DEL CARRUSEL */
+
+.campanas-carrusel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* CONTENEDOR DE TARJETAS */
+
+.campanas-tarjetas {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 5px 0;
+}
+
+.campanas-tarjetas::-webkit-scrollbar {
+    display: none;
+}
+
+/* TARJETAS DE CAMPAÑAS */
+
+.tarjeta {
+    flex: 0 0 max(220px, calc((100% - 50px) / 3));
+    min-height: 270px;
+    background-color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    scroll-snap-align: start;
+}
+
+/* ÍCONOS DE LAS TARJETAS */
+
+.tarjeta-icono {
+    width: 65px;
+    height: 65px;
+    color: #080808;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+/* TÍTULOS DE LAS TARJETAS */
+
+.tarjeta h2 {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1.3;
+    color: #080808;
+    margin-bottom: 20px;
+}
+
+.tarjeta h2 span {
+    display: block;
+    color: #237b42;
+}
+
+/* CRITERIO 6: BOTONES CONOCE MÁS */
+
+.boton-tarjeta {
+    background-color: #080808;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: auto;
+    transition: background-color 0.3s ease;
+}
+
+.boton-tarjeta:hover {
+    background-color: #237b42;
+}
+
+/* CRITERIO 7: FLECHAS DEL CARRUSEL */
+
+.flecha {
+    width: 32px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    color: #080808;
+    font-size: 25px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color 0.3s ease;
+}
+
+.flecha:hover {
+    color: #237b42;
+}
+
+.flecha:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+/* ACCESIBILIDAD DE LOS BOTONES */
+
+button:focus-visible {
+    outline: 3px solid #237b42;
+    outline-offset: 4px;
+}
+
+/* ADAPTACIÓN A PANTALLAS MEDIANAS */
+
+@media (max-width: 1200px) {
+
+    .campanas {
+        padding: 40px 30px;
+        gap: 25px;
+    }
+
+    .campanas-contenido {
+        max-width: 330px;
+    }
+
+    .campanas h1 {
+        font-size: 36px;
+    }
+
+}
+
+/* ADAPTACIÓN A TABLETS */
+
+@media (max-width: 900px) {
+
+    .campanas {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .campanas-contenido {
+        max-width: 100%;
+    }
+
+    .campanas-carrusel {
+        width: 100%;
+        flex: none;
+    }
+
+    .campanas-tarjetas {
+        gap: 20px;
+    }
+
+    .tarjeta {
+        flex: 0 0 max(220px, calc((100% - 40px) / 3));
+    }
+
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+
+    .campanas {
+        padding: 35px 20px;
+    }
+
+    .campanas h1 {
+        font-size: clamp(24px, 7vw, 32px);
+        margin-bottom: 20px;
+    }
+
+    .campanas p {
+        font-size: 14px;
+    }
+
+    .campanas-carrusel {
+        gap: 5px;
+    }
+
+    .tarjeta {
+        flex: 0 0 100%;
+        min-height: 250px;
+    }
+
+    .tarjeta h2 {
+        font-size: 21px;
+    }
+
+    .tarjeta-icono {
+        width: 55px;
+        height: 55px;
+    }
+
+    .flecha {
+        width: 25px;
+        font-size: 20px;
+    }
+
+}
