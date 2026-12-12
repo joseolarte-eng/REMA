@@ -106,3 +106,48 @@ body {
     border-radius: 24px;
   }
 }
+
+/* Contenedor individual de pregunta + respuesta */
+.faq-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Rotación suave de la flecha */
+.faq-botton::after {
+  transition: transform 0.25s ease;
+}
+
+.faq-item.activo .faq-botton::after {
+  transform: rotate(-135deg);
+  margin-top: 4px;
+}
+
+/* Contenedor de la respuesta desplegable */
+.faq-respuesta {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 0 0 20px 20px;
+  margin: -14px 12px 0 12px;
+  padding: 0 24px;
+  border-left: 1.5px solid transparent;
+  border-right: 1.5px solid transparent;
+  border-bottom: 1.5px solid transparent;
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease,
+    border-color 0.2s ease;
+}
+
+.faq-item.activo .faq-respuesta {
+  max-height: 220px;
+  padding: 22px 24px 16px 24px;
+  border-color: #d1d5db;
+}
+
+.faq-respuesta p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #374151;
+}
