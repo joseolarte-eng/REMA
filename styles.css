@@ -32,7 +32,7 @@ body {
   padding-left: 4px;
 }
 
-/* Subtítulo "Resuelve tus dudas sobre el servicio de REMA." */
+/* Párrafo descriptivo */
 .faq-descripcion {
   font-size: 0.92rem;
   font-weight: 400;
@@ -49,12 +49,13 @@ body {
   gap: 8px;
 }
 
-/* Botones blancos redondeados */
-.faq-boton {
+/* Botones blancos tipo píldora (coincidiendo con .faq-botton de tu HTML) */
+.faq-botton {
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
   background-color: #ffffff;
   border: 1.5px solid #d1d5db;
   border-radius: 999px;
@@ -66,12 +67,87 @@ body {
   text-align: left;
   cursor: pointer;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
-/* Flecha hacia abajo (chevron) a la derecha */
-.faq-flecha {
-  width: 22px;
-  height: 22px;
-  color: #000000;
+.faq-botton:hover {
+  background-color: #f8fafc;
+  border-color: #9ca3af;
+}
+
+/* Flecha hacia abajo dibujada con CSS a la derecha del botón */
+.faq-botton::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-right: 2.5px solid #000000;
+  border-bottom: 2.5px solid #000000;
+  transform: rotate(45deg);
   flex-shrink: 0;
+  margin-top: -4px;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 600px) {
+  .faq-tarjeta {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+
+  .faq-subtitulo {
+    font-size: 1.45rem;
+  }
+
+  .faq-botton {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    border-radius: 24px;
+  }
+}
+
+/* Contenedor individual de pregunta + respuesta */
+.faq-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Rotación suave de la flecha */
+.faq-botton::after {
+  transition: transform 0.25s ease;
+}
+
+.faq-item.activo .faq-botton::after {
+  transform: rotate(-135deg);
+  margin-top: 4px;
+}
+
+/* Contenedor de la respuesta desplegable */
+.faq-respuesta {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 0 0 20px 20px;
+  margin: -14px 12px 0 12px;
+  padding: 0 24px;
+  border-left: 1.5px solid transparent;
+  border-right: 1.5px solid transparent;
+  border-bottom: 1.5px solid transparent;
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease,
+    border-color 0.2s ease;
+}
+
+.faq-item.activo .faq-respuesta {
+  max-height: 220px;
+  padding: 22px 24px 16px 24px;
+  border-color: #d1d5db;
+}
+
+.faq-respuesta p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #374151;
 }
